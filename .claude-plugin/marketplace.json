@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "sentinel-ai",
-      "source": ".",
+      "source": ".", # Your marketplace.json is broken.  See https://code.claude.com/docs/en/plugin-marketplaces#plugin-sources.  Suggest adding an Issues item to this repo.
       "description": "Real-time safety guardrails for LLM applications. Scans for prompt injection, PII leaks, harmful content, toxicity, hallucinations, and dangerous tool calls with sub-millisecond latency.",
       "version": "0.5.0",
       "author": {
